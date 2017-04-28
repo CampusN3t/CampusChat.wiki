@@ -1,0 +1,2 @@
+Welcome to the CampusChat wiki!
+Our main aim of this chat web application is to develop a good and fun Graphical user Interface where students can see other students,send them messages,update their profiles and logout as well..The project needs development..Play with it and bring up codes that adds good colors,size e.t.c
